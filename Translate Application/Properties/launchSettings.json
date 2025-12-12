@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Translate Application": {
+      "commandName": "Project",
+      "commandLineArgs": "\"D:\\CytExpert\\Localization Application\\Language Decompile\""
+    }
+  }
+}
